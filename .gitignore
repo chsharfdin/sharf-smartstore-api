@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+db.sqlite3
+staticfiles/
+media/**
+!media/product_images/
+!media/banners/
+!media/avatars/
+.env
+venv/
+env/
+*.egg-info/
+.DS_Store
